@@ -2,6 +2,7 @@ import {ActionIcon, Badge, Button, Flex, Group, Image, Rating, Stack, Text} from
 import {Card} from "@mantine/core";
 import {useState} from "react";
 import {Add, Minus, ShoppingCart} from "iconsax-reactjs";
+import Phone from "/public/phone.png"
 
 type RecommendCardProps = {
     id?: number;
@@ -15,7 +16,7 @@ export const RecommendCard = ({id}: RecommendCardProps) => {
                 <Stack align={"center"}>
                     <Flex justify={"center"} w={"148px"} h={"148px"}>
                         <Image
-                            src="/public/phone.png"
+                            src={Phone}
                             alt="Norway"
                         />
                     </Flex>
